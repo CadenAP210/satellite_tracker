@@ -1,0 +1,321 @@
+{
+ "verification": {
+  "satellites": 32,
+  "rows": 710,
+  "max_position_error_km": 1.1819250542551187e-07,
+  "max_velocity_error_km_s": 8.528685513976665e-10,
+  "init_errors": [
+   [
+    "33334",
+    3
+   ]
+  ]
+ },
+ "speed": {
+  "satrack_us_per_call_near_earth": 6.233749999955762,
+  "satrack_us_per_call_deep_space": 10.170506249778555,
+  "vallado_cpp_us_per_call_near_earth": 0.2768979000393301
+ },
+ "force_models": {
+  "00005": {
+   "label": "Vanguard 1: LEO, 650 x 3800 km",
+   "deep_space": false,
+   "from_epoch_state": {
+    "two-body": {
+     "after_1_day_km": 913.3750349843227,
+     "after_3_days_km": 2616.4129843960463
+    },
+    "J2": {
+     "after_1_day_km": 379.95148416966094,
+     "after_3_days_km": 831.1094197631314
+    },
+    "J2-J4": {
+     "after_1_day_km": 380.28757941303,
+     "after_3_days_km": 833.6188708564774
+    },
+    "J2-J4 + Sun + Moon": {
+     "after_1_day_km": 380.13342945750696,
+     "after_3_days_km": 832.9119460477407
+    }
+   },
+   "fitted": {
+    "two-body": {
+     "rms_km": 186.40859237498358,
+     "max_km": 478.3429301590039
+    },
+    "J2": {
+     "rms_km": 1.3162581907487603,
+     "max_km": 2.6264830462062356
+    },
+    "J2-J4": {
+     "rms_km": 1.6786837169199371,
+     "max_km": 3.105652984315902
+    },
+    "J2-J4 + Sun + Moon": {
+     "rms_km": 1.3169827203060849,
+     "max_km": 2.135605167889378
+    }
+   }
+  },
+  "28129": {
+   "label": "GPS (NAVSTAR 53): MEO, 12 h",
+   "deep_space": true,
+   "from_epoch_state": {
+    "two-body": {
+     "after_1_day_km": 33.5994459960989,
+     "after_3_days_km": 99.64989994735022
+    },
+    "J2": {
+     "after_1_day_km": 1.6495548883100544,
+     "after_3_days_km": 5.513002649098786
+    },
+    "J2-J4": {
+     "after_1_day_km": 1.6500969930688079,
+     "after_3_days_km": 5.515472653846266
+    },
+    "J2-J4 + Sun + Moon": {
+     "after_1_day_km": 1.8861832281452304,
+     "after_3_days_km": 5.572297515311409
+    }
+   },
+   "fitted": {
+    "two-body": {
+     "rms_km": 9.6237260037371,
+     "max_km": 23.244242805547074
+    },
+    "J2": {
+     "rms_km": 0.4762204088446478,
+     "max_km": 1.1913334821980583
+    },
+    "J2-J4": {
+     "rms_km": 0.47623630357086594,
+     "max_km": 1.1920542461895043
+    },
+    "J2-J4 + Sun + Moon": {
+     "rms_km": 0.2065125108279516,
+     "max_km": 0.3860141530704924
+    }
+   }
+  },
+  "08195": {
+   "label": "Molniya 2-14: 12 h, e = 0.69",
+   "deep_space": true,
+   "from_epoch_state": {
+    "two-body": {
+     "after_1_day_km": 244.05930730759104,
+     "after_3_days_km": 691.2820503530629
+    },
+    "J2": {
+     "after_1_day_km": 16.765507623095196,
+     "after_3_days_km": 42.359910921532894
+    },
+    "J2-J4": {
+     "after_1_day_km": 16.808674678189828,
+     "after_3_days_km": 42.473084043227225
+    },
+    "J2-J4 + Sun + Moon": {
+     "after_1_day_km": 22.189803281440224,
+     "after_3_days_km": 62.67108584453717
+    }
+   },
+   "fitted": {
+    "two-body": {
+     "rms_km": 54.027315167588974,
+     "max_km": 102.82987355378316
+    },
+    "J2": {
+     "rms_km": 8.001420333706646,
+     "max_km": 15.042774703694029
+    },
+    "J2-J4": {
+     "rms_km": 7.206676310340824,
+     "max_km": 13.585774057836357
+    },
+    "J2-J4 + Sun + Moon": {
+     "rms_km": 3.329806826274943,
+     "max_km": 5.323191737724403
+    }
+   }
+  },
+  "24208": {
+   "label": "Italsat 2: geostationary",
+   "deep_space": true,
+   "from_epoch_state": {
+    "two-body": {
+     "after_1_day_km": 15.457306609289361,
+     "after_3_days_km": 43.08277469635608
+    },
+    "J2": {
+     "after_1_day_km": 4.485651863262023,
+     "after_3_days_km": 16.577624050425285
+    },
+    "J2-J4": {
+     "after_1_day_km": 4.4865159844493,
+     "after_3_days_km": 16.58038183649631
+    },
+    "J2-J4 + Sun + Moon": {
+     "after_1_day_km": 9.938053654670373,
+     "after_3_days_km": 32.40033055025901
+    }
+   },
+   "fitted": {
+    "two-body": {
+     "rms_km": 1.6848401049371808,
+     "max_km": 3.582464694541866
+    },
+    "J2": {
+     "rms_km": 1.9331913690479252,
+     "max_km": 3.9141685537048847
+    },
+    "J2-J4": {
+     "rms_km": 1.9330756141902017,
+     "max_km": 3.917464578338389
+    },
+    "J2-J4 + Sun + Moon": {
+     "rms_km": 1.0358741385707244,
+     "max_km": 1.6575530997843422
+    }
+   }
+  }
+ },
+ "iss": {
+  "observer": "Royal Observatory, Greenwich",
+  "passes": [
+   {
+    "rise_utc": "2008-09-20 19:53:47",
+    "max_elevation": 28.0,
+    "rise_az": 213,
+    "set_az": 89,
+    "duration_s": 311,
+    "visible": false
+   },
+   {
+    "rise_utc": "2008-09-20 21:28:33",
+    "max_elevation": 83.5,
+    "rise_az": 257,
+    "set_az": 82,
+    "duration_s": 353,
+    "visible": false
+   },
+   {
+    "rise_utc": "2008-09-20 23:03:54",
+    "max_elevation": 85.0,
+    "rise_az": 278,
+    "set_az": 101,
+    "duration_s": 353,
+    "visible": false
+   },
+   {
+    "rise_utc": "2008-09-21 00:39:22",
+    "max_elevation": 29.1,
+    "rise_az": 272,
+    "set_az": 146,
+    "duration_s": 313,
+    "visible": false
+   },
+   {
+    "rise_utc": "2008-09-21 18:46:09",
+    "max_elevation": 14.5,
+    "rise_az": 178,
+    "set_az": 106,
+    "duration_s": 208,
+    "visible": true
+   },
+   {
+    "rise_utc": "2008-09-21 20:19:52",
+    "max_elevation": 55.2,
+    "rise_az": 240,
+    "set_az": 82,
+    "duration_s": 347,
+    "visible": false
+   },
+   {
+    "rise_utc": "2008-09-21 21:55:07",
+    "max_elevation": 84.0,
+    "rise_az": 271,
+    "set_az": 89,
+    "duration_s": 353,
+    "visible": false
+   },
+   {
+    "rise_utc": "2008-09-21 23:30:29",
+    "max_elevation": 53.2,
+    "rise_az": 278,
+    "set_az": 122,
+    "duration_s": 345,
+    "visible": false
+   },
+   {
+    "rise_utc": "2008-09-22 01:06:37",
+    "max_elevation": 13.8,
+    "rise_az": 252,
+    "set_az": 185,
+    "duration_s": 192,
+    "visible": false
+   },
+   {
+    "rise_utc": "2008-09-22 19:11:29",
+    "max_elevation": 30.5,
+    "rise_az": 216,
+    "set_az": 88,
+    "duration_s": 318,
+    "visible": true
+   },
+   {
+    "rise_utc": "2008-09-22 20:46:20",
+    "max_elevation": 86.3,
+    "rise_az": 259,
+    "set_az": 83,
+    "duration_s": 354,
+    "visible": false
+   },
+   {
+    "rise_utc": "2008-09-22 22:21:42",
+    "max_elevation": 82.0,
+    "rise_az": 278,
+    "set_az": 103,
+    "duration_s": 353,
+    "visible": false
+   },
+   {
+    "rise_utc": "2008-09-22 23:57:12",
+    "max_elevation": 26.8,
+    "rise_az": 270,
+    "set_az": 149,
+    "duration_s": 305,
+    "visible": false
+   }
+  ],
+  "altitude_km": {
+   "min": 348.92041473345944,
+   "max": 374.15105169180606
+  }
+ },
+ "decay": {
+  "06251": {
+   "label": "Delta 1 debris, B* = 1.3e-4",
+   "decayed_after_days": null,
+   "altitude_range_first_day_km": [
+    379.4432162404728,
+    434.81554948618486
+   ],
+   "altitude_range_last_day_km": [
+    377.7090682572298,
+    421.82020758305225
+   ]
+  },
+  "29141": {
+   "label": "SL-14 debris, B* = 0.135",
+   "decayed_after_days": 0.29444444444444445,
+   "error_code": 6,
+   "altitude_range_first_day_km": [
+    21.795963555799972,
+    315.91847260806117
+   ],
+   "altitude_range_last_day_km": [
+    21.795963555799972,
+    315.91847260806117
+   ]
+  }
+ }
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satrack"
+version = "0.1.0"
+description = "SGP4/SDP4 satellite propagation from scratch, verified against the reference implementation, with pass prediction"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.22", "scipy>=1.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+plots = ["matplotlib>=3.5"]
+
+[tool.setuptools]
+packages = ["satrack"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
